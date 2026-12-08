@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+# optional, for the embedding models and the fine-tuned transformer (Section 6 of the notebook)
+# torch                  (install the build that matches your GPU, see https://pytorch.org)
+# transformers
+# sentencepiece
+# protobuf
+# sentence-transformers

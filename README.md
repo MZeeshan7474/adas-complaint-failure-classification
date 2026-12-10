@@ -96,4 +96,6 @@ third decimal between library versions and hardware. The notebook writes the pac
 Complaint narratives come from the public NHTSA Office of Defects Investigation complaint file:
 https://static.nhtsa.gov/odi/ffdd/cmpl/FLAT_CMPL.zip
 
+## License
 
+Copyright (c) 2026 Muhammad Zeeshan Younas. Released under the [MIT License](LICENSE). You may use, modify, and redistribute this code provided the copyright notice is kept. If you use this work, please cite it. The NHTSA complaint data is not covered by this license and keeps its own terms.
